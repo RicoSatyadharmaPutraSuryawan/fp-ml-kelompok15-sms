@@ -1,0 +1,21 @@
+label,Naive Bayes (scratch),K-NN,K-NN + SVD,MLP,n_model_salah
+normal,promo,promo,promo,promo,4
+penipuan,promo,promo,promo,promo,4
+promo,penipuan,penipuan,penipuan,penipuan,4
+normal,penipuan,penipuan,penipuan,penipuan,4
+promo,penipuan,normal,penipuan,penipuan,4
+penipuan,promo,promo,promo,promo,4
+normal,promo,promo,promo,promo,4
+normal,penipuan,penipuan,normal,penipuan,3
+normal,penipuan,penipuan,normal,penipuan,3
+penipuan,promo,penipuan,promo,promo,3
+promo,promo,normal,penipuan,normal,3
+promo,penipuan,promo,promo,penipuan,2
+promo,penipuan,promo,penipuan,promo,2
+normal,penipuan,normal,penipuan,normal,2
+normal,penipuan,normal,normal,penipuan,2
+penipuan,penipuan,penipuan,penipuan,normal,1
+normal,normal,promo,normal,normal,1
+normal,normal,normal,promo,normal,1
+penipuan,promo,penipuan,penipuan,penipuan,1
+promo,promo,promo,promo,normal,1
